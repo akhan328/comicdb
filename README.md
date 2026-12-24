@@ -4,6 +4,12 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## Development server
 
+Comic data comes from the [Metron API](https://metron.cloud). Create a `.env` file (gitignored) in the project root with your key:
+
+```
+METRON_API_KEY=your-key
+```
+
 To start a local development server, run:
 
 ```bash
